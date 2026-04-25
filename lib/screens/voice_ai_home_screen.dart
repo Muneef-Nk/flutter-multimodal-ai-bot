@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 // Standardized imports pointing to your new folder structure
 import 'face_detection_screen.dart';
+import 'snake_screen.dart';
 import 'text_to_text_screen.dart';
 import 'speech_to_text_screen.dart';
 import 'speech_to_speech_screen.dart';
@@ -48,6 +49,12 @@ class VoiceAIHomeScreen extends StatelessWidget {
             subtitle: "Real-time facial analysis",
             icon: Icons.face_unlock_outlined,
             screen: const FaceDetectionScreen(),
+          ),
+          _MenuButton(
+            title: "Snake",
+            subtitle: "Classic grid game",
+            icon: Icons.videogame_asset_outlined,
+            screen: const SnakeScreen(),
           ),
         ],
       ),
